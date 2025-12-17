@@ -54,20 +54,16 @@ class GameManager {
         clearRow(0)
     }
 
-    // מגריל שורה עליונה עם 0–2 אבנים (לא 3)
     fun randomizeTopRow() {
         clearRow(0)
 
-        // כמה אבנים: 0,1,2 (לא 3)
         val stonesCount = (0..2).random()
 
-        // בוחרים עמודות בלי כפילות
         val cols = (0 until COLS).shuffled().take(stonesCount)
         for (c in cols) {
             setStone(0, c)
         }
     }
-
 
     fun checkCollisionAndHandle(): Boolean {
         val lastRow = CAR_ROW
