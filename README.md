@@ -72,7 +72,7 @@ The scores screen is implemented using Fragments for the list and map.
 
 ## 🗺️ Map Integration
 
-* 🗺️ Google Maps Integration: 
+🗺️ Google Maps Integration: 
 Score locations are displayed on an interactive map.
 
 * 🎯 Clicking a score in the list automatically zooms the map to the corresponding location.
@@ -83,6 +83,8 @@ Score locations are displayed on an interactive map.
 Custom App Icon.
 
 Responsive Soccer-themed design with consistent visuals.
+
+<br>
 
 ## 📸 Game Screenshots
 
