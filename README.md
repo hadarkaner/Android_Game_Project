@@ -1,15 +1,12 @@
 # ⚽ SoccerGo
 
+<br>
+
 SoccerGo is an advanced endless Android game developed in Kotlin.
 
 The project was originally created as part of a User Interfaces Development course and features a modular UI architecture, sensor integration, and persistent data management.
 
 The player controls a soccer player who must dodge falling cones, collect soccer balls, and survive as long as possible while traveling the maximum distance.
-
-<br>
-<p align="left">
-  <img src="app/screenshots/menu.jpg" width="200">
-</p>
 
 <br>
 
@@ -25,11 +22,6 @@ The game supports both button-based and sensor-based controls.
 The game ends when all 3 lives are lost, triggering a custom Game Over dialog.
 
 <br>
-<p align="left">
-  <img src="app/screenshots/menu.jpg" width="200">
-</p>
-
-<br>
 
 ## ✨ Unique Features
 #### ⚽ Match Logic
@@ -40,11 +32,6 @@ The game ends when all 3 lives are lost, triggering a custom Game Over dialog.
 ⚽ **Soccer Ball Collection**: Collecting balls grants bonus points to the player.
 
 ❤️ **Lives System**: The player starts with 3 lives. Each collision with a cone removes one heart.
-
-<br>
-<p align="left">
-  <img src="app/screenshots/menu.jpg" width="200">
-</p>
 
 <br>
 
@@ -62,19 +49,9 @@ Tilt Forward → Increase game speed.
 Tilt Backward → Decrease game speed.
 
 <br>
-<p align="left">
-  <img src="app/screenshots/menu.jpg" width="200">
-</p>
-
-<br>
 
 ## 🔊 Audio
 📢 Collision Feedback: Vibration and sound effects play upon hitting a cone.
-
-<br>
-<p align="left">
-  <img src="app/screenshots/menu.jpg" width="200">
-</p>
 
 <br>
 
@@ -92,11 +69,6 @@ The scores screen is implemented using Fragments for the list and map.
   Automatic GPS logging for every record to map exactly where the match was played.
 
 <br>
-<p align="left">
-  <img src="app/screenshots/menu.jpg" width="200">
-</p>
-
-<br>
 
 ## 🗺️ Map Integration
 
@@ -104,11 +76,6 @@ The scores screen is implemented using Fragments for the list and map.
 Score locations are displayed on an interactive map.
 
 * 🎯 Clicking a score in the list automatically zooms the map to the corresponding location.
-
-<br>
-<p align="left">
-  <img src="app/screenshots/menu.jpg" width="200">
-</p>
 
 <br>
 
