@@ -66,7 +66,8 @@ Responsive Soccer-themed design with consistent visuals.
 ## 📸 Screenshots
 
 <p align="center">
-  <img src="screenshots/menu.png" width="250" title="Main Menu">
-  <img src="screenshots/game.png" width="250" title="Gameplay">
-  <img src="screenshots/map.png" width="250" title="High Scores Map">
+  <img src="app/screenshots/menu.jpg" width="200" title="Main Menu">
+  <img src="app/screenshots/game.jpg" width="200" title="Gameplay">
+  <img src="app/screenshots/map.jpg" width="200" title="High Scores Map">
+  <img src="app/screenshots/endGame.jpg" width="200" title="Game Over">
 </p>
