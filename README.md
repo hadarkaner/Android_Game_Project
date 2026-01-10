@@ -75,7 +75,7 @@ The scores screen is implemented using Fragments for the list and map.
 🗺️ Google Maps Integration: 
 Score locations are displayed on an interactive map.
 
-* 🎯 Clicking a score in the list automatically zooms the map to the corresponding location.
+🎯 Clicking a score in the list automatically zooms the map to the corresponding location.
 
 <br>
 
