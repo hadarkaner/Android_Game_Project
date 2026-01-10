@@ -56,17 +56,17 @@ Tilt Backward → Decrease game speed.
 <br>
 
 ## 🏆 High Scores System
-* 📊 Top 10 High Scores Table:
-  Local ranking system preserving the highest game scores.
+📊 **Top 10 High Scores Table:**
+Local ranking system preserving the highest game scores.
 
-* 💾 Persistence:
-  Secure serialization of session data into persistent JSON strings.
+💾 **Persistence:**
+Secure serialization of session data into persistent JSON strings.
 
-* 🧩 Modular UI: 
+🧩 **Modular UI:**
 The scores screen is implemented using Fragments for the list and map.
 
-* 📍 Geo-Location:
-  Automatic GPS logging for every record to map exactly where the match was played.
+📍 **Geo-Location:**
+Automatic GPS logging for every record to map exactly where the match was played.
 
 <br>
 
