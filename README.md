@@ -84,24 +84,28 @@ Custom App Icon.
 
 Responsive Soccer-themed design with consistent visuals.
 
-## 📸 Visuals
+## 📸 Game Screenshots
 
 ### 🏠 Main Menu
+Pick your control style – buttons or tilt – and get the ball rolling!
 <p align="center">
 <img src="app/screenshots/menu.jpg" width="250" title="Main Menu">
 </p>
 
 ### 🎮 Gameplay
+Run down the field, dodge the cones, and grab as many balls as you can!
 <p align="center">
 <img src="app/screenshots/game.jpg" width="250" title="Gameplay">
 </p>
 
 ### 🏁 Game Over Dialog
+Enter your name to save your score, then choose to play again or return to the menu.
 <p align="center">
 <img src="app/screenshots/endGame.jpg" width="250" title="Game Over">
 </p>
 
 ### 🏆 High Scores & Map
+See the top 10 scores and the exact locations where they happened on the map.
 <p align="center">
 <img src="app/screenshots/map.jpg" width="250" title="High Scores Map">
 </p>
